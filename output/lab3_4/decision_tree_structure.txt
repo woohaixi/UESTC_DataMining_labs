@@ -1,0 +1,10 @@
+=== 决策树结构 ===
+
+outlook
+  sunny: humidity
+    high: -> Play: no
+    normal: -> Play: yes
+  overcast: -> Play: yes
+  rainy: windy
+    FALSE: -> Play: yes
+    TRUE: -> Play: no

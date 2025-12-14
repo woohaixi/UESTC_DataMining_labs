@@ -1,0 +1,41 @@
+=== 缺失值处理统计信息 ===
+数据集: labor.arff
+总缺失值: 326
+数值列数量: 8
+分类列数量: 8
+
+各列缺失统计:
+- duration: 1个缺失 (1.8%)
+- wage-increase-first-year: 1个缺失 (1.8%)
+- wage-increase-second-year: 11个缺失 (19.3%)
+- wage-increase-third-year: 42个缺失 (73.7%)
+- cost-of-living-adjustment: 20个缺失 (35.1%)
+- working-hours: 6个缺失 (10.5%)
+- pension: 30个缺失 (52.6%)
+- standby-pay: 48个缺失 (84.2%)
+- shift-differential: 26个缺失 (45.6%)
+- education-allowance: 35个缺失 (61.4%)
+- statutory-holidays: 4个缺失 (7.0%)
+- vacation: 6个缺失 (10.5%)
+- longterm-disability-assistance: 29个缺失 (50.9%)
+- contribution-to-dental-plan: 20个缺失 (35.1%)
+- bereavement-assistance: 27个缺失 (47.4%)
+- contribution-to-health-plan: 20个缺失 (35.1%)
+
+策略一填充值:
+- duration: 均值: 2.1607
+- wage-increase-first-year: 均值: 3.8036
+- wage-increase-second-year: 均值: 3.9717
+- wage-increase-third-year: 均值: 3.9133
+- working-hours: 均值: 38.0392
+- standby-pay: 均值: 7.4444
+- shift-differential: 均值: 4.8710
+- statutory-holidays: 均值: 11.0943
+- cost-of-living-adjustment: 众数: 'none'
+- pension: 众数: 'empl_contr'
+- education-allowance: 众数: 'no'
+- vacation: 众数: 'below_average'
+- longterm-disability-assistance: 众数: 'yes'
+- contribution-to-dental-plan: 众数: 'half'
+- bereavement-assistance: 众数: 'yes'
+- contribution-to-health-plan: 众数: 'full'
